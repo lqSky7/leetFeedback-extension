@@ -9,7 +9,7 @@
 <p>
   <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension">
   <img src="https://img.shields.io/badge/Firefox-Extension-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Firefox Extension">
-  <img src="https://img.shields.io/badge/License-MIT-45B7D1?style=flat-square" alt="MIT License">
+  <img src="https://img.shields.io/badge/License-MITNC--1.0-45B7D1?style=flat-square" alt="MITNC-1.0 License">
   <img src="https://img.shields.io/badge/Status-Beta-FF6B6B?style=flat-square" alt="Beta Status">
   <img src="https://img.shields.io/badge/Free-Forever-4ECDC4?style=flat-square" alt="Free Forever">
 </p>
@@ -20,7 +20,7 @@
 
 ## Overview
 
-Traverse is an open-source browser extension that automatically tracks coding practice sessions, Basically Turns DSA into a habit with Streaks, Leaderboards, Friends and Achievements; right on your existing coding platforms.
+Traverse is a source-available browser extension that automatically tracks coding practice sessions, Basically Turns DSA into a habit with Streaks, Leaderboards, Friends and Achievements; right on your existing coding platforms.
 
 <table>
   <tr>
@@ -152,7 +152,7 @@ see CONTRIBUTING.md
 
 <div align="center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin: 30px 0;">
 
-### Open Source Community
+### Community
 
 Traverse is developed by the community, for the community. All features remain free forever.
 
@@ -166,7 +166,7 @@ Traverse is developed by the community, for the community. All features remain f
 
 ## License
 
-MIT License - Free to use, modify, and distribute.
+Original project work covered by the [license scope](LICENSE-SCOPE.md) is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE), a source-available license. Existing third-party rights and notices are preserved. Earlier MIT-granted rights remain unchanged.
 
 ---
 
